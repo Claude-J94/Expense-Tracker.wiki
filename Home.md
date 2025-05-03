@@ -57,3 +57,10 @@ The UI is built using:
 
 ### Can I use this without internet?
 > Yes! It's a local desktop app and stores everything on your computer.
+
+### Does it support filtering or charts?
+> Not yet. Those are planned features. You’re welcome to contribute!
+
+### Can I export the data?
+
+> Yes. The data is already in a `.csv` file which opens in Excel or Google Sheets.
