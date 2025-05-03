@@ -49,3 +49,11 @@ The UI is built using:
 - `QTableWidget` for displaying data
 - `QPushButton` for interaction
 - `QMessageBox` for alerts
+
+
+# 5. FAQ
+
+# ❓ FAQ
+
+### Can I use this without internet?
+> Yes! It's a local desktop app and stores everything on your computer.
