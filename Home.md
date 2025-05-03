@@ -16,4 +16,10 @@ Start by visiting the [Getting Started](./Getting-Started) page.
 - PyQt5
 
 ### 🔧 Installation
+git clone https://github.com/your-username/expense-tracker.git
+cd expense-tracker
+pip install PyQt5
+python app.py
+
+### 3. **Features**
 
