@@ -32,3 +32,20 @@ python app.py
   - Total spend
   - Category-wise spend
 - Data stored in a human-readable CSV file
+
+# 4.How It Works
+
+# ⚙️ How It Works
+
+The app uses PyQt5 to create a GUI that interacts with a CSV file.
+
+- When you **add** an expense, it appends a row to `expenses.csv`.
+- When you **modify** an entry, it updates the selected row in the file.
+- When you **delete**, it removes that row from the file.
+- The **summary** is calculated by reading all entries and grouping by category.
+
+The UI is built using:
+- `QLineEdit` for input fields
+- `QTableWidget` for displaying data
+- `QPushButton` for interaction
+- `QMessageBox` for alerts
