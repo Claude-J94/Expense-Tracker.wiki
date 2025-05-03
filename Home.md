@@ -23,3 +23,12 @@ python app.py
 
 ### 3. **Features**
 
+# ✨ Features
+
+- Add expenses with date, category, amount, and description
+- Modify existing entries
+- Delete selected expenses
+- View summary reports
+  - Total spend
+  - Category-wise spend
+- Data stored in a human-readable CSV file
